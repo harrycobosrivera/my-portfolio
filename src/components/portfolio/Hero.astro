@@ -18,6 +18,7 @@ interface Props {
 }
 
 const { copy, base } = Astro.props;
+const githubUsername = "harrycobosrivera";
 ---
 
 <section class="hero section-shell" aria-labelledby="hero-title">
@@ -50,11 +51,11 @@ const { copy, base } = Astro.props;
       <span class="avatar-orbit" aria-hidden="true"></span>
     </div>
     <p class="profile-name">Harry Cobos</p>
-    <p class="profile-handle">@Harrycr5 <span>·</span> Peru</p>
+    <p class="profile-handle">@{githubUsername} <span>·</span> Peru</p>
     <div class="profile-divider"></div>
     <p class="profile-note">{copy.profileNote}</p>
     <div class="social-links">
-      <a href="https://github.com/Harrycr5" target="_blank" rel="noreferrer" aria-label="GitHub">
+      <a href={`https://github.com/${githubUsername}`} target="_blank" rel="noreferrer" aria-label="GitHub">
         <img src={`${base}images/webp/github.webp`} alt="" width="24" height="24" />
       </a>
       <a href="https://www.linkedin.com/in/harry-cobos-rivera-93065a314/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
