@@ -46,9 +46,9 @@ const es = {
   starterDescription:
     "Una base reutilizable con FastAPI para gestionar usuarios, perfiles, permisos y sesiones, con PostgreSQL.",
   viewRepo: "Ver repositorio",
-  fortniteType: "EXPERIMENTO FRONTEND",
-  fortniteDescription:
-    "Un proyecto para practicar frontend e integrar datos y funcionalidades de la API de Fortnite.",
+  hotelType: "GESTIÓN HOTELERA · BACKEND",
+  hotelDescription:
+    "Una API con FastAPI para gestionar habitaciones, reservas, huéspedes y caja, con cobros mediante Culqi y reportes mensuales para DIRCETUR en Excel.",
   stackEyebrow: "HERRAMIENTAS QUE USO",
   stackTitle: "Mi caja de herramientas",
   stackIntro:

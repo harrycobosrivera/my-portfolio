@@ -48,9 +48,9 @@ const en = {
   starterDescription:
     "A reusable FastAPI starting point with user accounts, profiles, permissions, and sessions, backed by PostgreSQL.",
   viewRepo: "View repository",
-  fortniteType: "FRONTEND EXPERIMENT",
-  fortniteDescription:
-    "A frontend practice project exploring Fortnite data and API-powered experiences.",
+  hotelType: "HOTEL MANAGEMENT · BACKEND",
+  hotelDescription:
+    "A FastAPI service for managing rooms, reservations, guests, and cash operations, with Culqi payments and monthly DIRCETUR reports in Excel.",
   stackEyebrow: "TOOLS I USE",
   stackTitle: "My toolkit",
   stackIntro:
